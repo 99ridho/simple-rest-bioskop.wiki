@@ -176,3 +176,109 @@ GET /theater/:theater_id/movies
   ]
 }
 ```
+
+## List Upcoming Movie Schedule
+
+### Endpoint URL
+
+```
+GET /movie/upcoming
+```
+
+### Parameters
+
+No parameters
+
+### Response Example
+
+```json
+{
+  "data": [
+    {
+      "id": 1,
+      "theater_id": 1,
+      "name": "Keluarga Tak Kasat Mata",
+      "synopsis": "Film Horor",
+      "duration": 145,
+      "genre": "Horror",
+      "release_year": 2017,
+      "theater_detail": {
+        "id": 1,
+        "name": "Bioskop Jaya",
+        "address": "Jalan Malang",
+        "description": "Bioskop Murah"
+      },
+      "play_date": "2018-01-20T17:45:00Z"
+    },
+    {
+      "id": 1,
+      "theater_id": 1,
+      "name": "Keluarga Tak Kasat Mata",
+      "synopsis": "Film Horor",
+      "duration": 145,
+      "genre": "Horror",
+      "release_year": 2017,
+      "theater_detail": {
+        "id": 1,
+        "name": "Bioskop Jaya",
+        "address": "Jalan Malang",
+        "description": "Bioskop Murah"
+      },
+      "play_date": "2018-01-20T10:39:00Z"
+    }
+  ]
+}
+```
+
+## List Now Playing Movie Schedule
+
+### Endpoint URL
+
+```
+GET /movie/now
+```
+
+### Parameters
+
+No parameters
+
+### Response Example
+
+```json
+{
+  "data": [
+    {
+      "id": 1,
+      "theater_id": 1,
+      "name": "Keluarga Tak Kasat Mata",
+      "synopsis": "Film Horor",
+      "duration": 145,
+      "genre": "Horror",
+      "release_year": 2017,
+      "theater_detail": {
+        "id": 1,
+        "name": "Bioskop Jaya",
+        "address": "Jalan Malang",
+        "description": "Bioskop Murah"
+      },
+      "play_date": "2018-01-20T17:45:00Z"
+    },
+    {
+      "id": 1,
+      "theater_id": 1,
+      "name": "Keluarga Tak Kasat Mata",
+      "synopsis": "Film Horor",
+      "duration": 145,
+      "genre": "Horror",
+      "release_year": 2017,
+      "theater_detail": {
+        "id": 1,
+        "name": "Bioskop Jaya",
+        "address": "Jalan Malang",
+        "description": "Bioskop Murah"
+      },
+      "play_date": "2018-01-20T10:39:00Z"
+    }
+  ]
+}
+```
